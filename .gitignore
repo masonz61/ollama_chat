@@ -1,0 +1,10 @@
+# Ignore log files
+*.log
+*.pyc
+
+# Ignore a specific folder and its contents
+temp/
+*/__pycache__/
+
+# Ignore local configuration files
+.env
