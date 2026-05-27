@@ -1,4 +1,5 @@
-#Ollama chat
+# Ollama chat
+
 A simple web interface to chat with local ollama
 
 ## Set up
